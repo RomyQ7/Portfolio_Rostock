@@ -1,0 +1,8 @@
+/*
+!/*.py
+!/README.md
+!/requirements.txt
+!/.gitignore
+!/github_ergebnisse/
+/github_ergebnisse/*
+!/github_ergebnisse/*.csv
